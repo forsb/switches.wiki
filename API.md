@@ -1,6 +1,6 @@
 The application runs as a RESTful API, with the following commands:
 
-### GET <hostname>/switches/
+### GET [hostname]/switches/
 Retreive public/index.html.
 
 ### GET <hostname>/resources/
