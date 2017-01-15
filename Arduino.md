@@ -1,6 +1,6 @@
 ## Pins
-| VCC         |     - | 1 | 14 | -     | GND     |
 |-------------|------:|--:|----|-------|---------|
+| VCC         |     - | 1 | 14 | -     | GND     |
 | Photo power |   D10 | 2 | 13 | A/D 0 | Trimpot |
 | RF power    |    D9 | 3 | 12 | A/D 1 | Photo   |
 | Reset       |     - | 4 | 11 | A/D 2 | CE      |
