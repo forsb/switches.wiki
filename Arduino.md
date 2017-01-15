@@ -1,4 +1,5 @@
 ## Pins
+|Function     |Arduino|Phy|Phy |Arduino|Function |
 |-------------|------:|--:|----|-------|---------|
 | VCC         |     - | 1 | 14 | -     | GND     |
 | Photo power |   D10 | 2 | 13 | A/D 0 | Trimpot |
